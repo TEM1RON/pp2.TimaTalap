@@ -12,7 +12,7 @@ def main() -> None:
     pygame.display.set_caption("Moving Ball")
     clock = pygame.time.Clock()
 
-    # Диаметр 50x50 -> радиус 25
+    # d r
     ball = Ball(x=WIDTH // 2, y=HEIGHT // 2, radius=25, step=20)
 
     while True:

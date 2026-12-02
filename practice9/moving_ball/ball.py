@@ -20,7 +20,7 @@ class Ball:
         new_x = self.x + dx * self.step
         new_y = self.y + dy * self.step
 
-        # Игнорируем ввод, если шар выйдет за границы экрана
+        # ignoring
         if new_x - self.radius < 0 or new_x + self.radius > screen_width:
             return
         if new_y - self.radius < 0 or new_y + self.radius > screen_height:

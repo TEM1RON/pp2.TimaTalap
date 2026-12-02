@@ -37,9 +37,7 @@ class MickeyClock:
         pivot = pygame.math.Vector2(w * pivot_ratio[0], h * pivot_ratio[1])
         img_center = pygame.math.Vector2(w / 2.0, h / 2.0)
 
-        # Вектор от центра картинки до точки крепления (начало руки)
         offset_from_center = pivot - img_center
-        # В Pygame rotate() поворачивает на +angle против часовой стрелки,
         # в Vector2.rotate() положительный угол — по часовой, поэтому берем -angle
         rotated_offset = offset_from_center.rotate(-angle)
 
